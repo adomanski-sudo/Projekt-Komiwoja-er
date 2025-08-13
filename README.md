@@ -1,0 +1,2 @@
+# Projekt Komiwojażer
+Pierwszy commit.
